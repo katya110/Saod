@@ -1,0 +1,27 @@
+# Объектные файлы, библиотеки и бинарники (C/C++)
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.out
+*.exe
+
+# Папки сборки и отладка
+build/
+cmake-build-*/
+*.dSYM/
+vgcore.*
+core
+
+# Редакторы и ОС
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Временные файлы и логи
+*.log
+*.tmp
